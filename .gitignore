@@ -1,0 +1,8 @@
+*.exe
+*.o
+*.obj
+*.csv
+bayline
+run_tests
+.vs/
+.vscode/
